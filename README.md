@@ -2,6 +2,10 @@
 
 One command. One topic. One ready-to-upload Short.
 
+![Command turns a script into a vertical video with word-by-word captions](docs/demo.gif)
+
+*Only the `produce` step, with a ready-made script and plain colour backgrounds in place of AI b-roll.*
+
 ```bash
 python -m verticals run --news "Apple CEO Tim Cook steps down" --niche tech
 ```
@@ -103,8 +107,6 @@ python -m verticals run --news "your topic" --niche general --provider gemini --
 | Ollama (local) + Edge TTS | $0.00 |
 
 ---
-
-
 
 ## Trending Topics (Auto-Discovery)
 
