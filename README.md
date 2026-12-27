@@ -1,10 +1,10 @@
+<table align="right"><tr><td><img width="400" src="docs/demo.gif" alt="Command turns a script into a vertical video with word-by-word captions"><br><sub>Only the <code>produce</code> step, with a ready-made script and<br>plain colour backgrounds in place of AI b-roll.</sub></td></tr></table>
+
 # Verticals - AI YouTube Shorts on Autopilot
 
 One command. One topic. One ready-to-upload Short.
 
-![Command turns a script into a vertical video with word-by-word captions](docs/demo.gif)
-
-*Only the `produce` step, with a ready-made script and plain colour backgrounds in place of AI b-roll.*
+<br clear="right">
 
 ```bash
 python -m verticals run --news "Apple CEO Tim Cook steps down" --niche tech
